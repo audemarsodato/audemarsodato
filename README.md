@@ -2,11 +2,9 @@
 
 <!-- [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;MERN+Stack+Developer;Building+through+projects;Always+learning+something+new)](https://git.io/typing-svg) -->
 
-I'm a 3rd-year Information Technology student with passion for building practical web applications. I enjoy writing code, software engineering, and turning ideas into projects by learning through building.
+Information Technology student with passion for building practical web applications. I enjoy writing code, software engineering, and turning ideas into projects by learning through building.
 
 **Focus: JavaScript • React • Node.js • Express • MongoDB**
-
-🚀 Currently looking for a voluntary student internship in Web Development (Remote or Hybrid) where I can contribute, learn from experienced developers, and continue improving my skills.
 
 ## 💻 Tech Stack
 
@@ -33,7 +31,7 @@ I'm a 3rd-year Information Technology student with passion for building practica
 ## 🚀 Featured Projects
 ### 📋 EisenPlan
 
-A full-stack task management application built with the MERN stack that helps users prioritize tasks using the Eisenhower Matrix.
+A task management application built with the MERN stack that helps users prioritize tasks using the Eisenhower Matrix.
 
 - [https://eisenplan.netlify.app/](https://eisenplan.netlify.app/)
 - [Repository](https://github.com/audemarsodato/eisenplan)
@@ -48,7 +46,7 @@ A Social recipe management application helping house cooks answer "Ano kaya lulu
 ## 🔭 What I'm Working On
 
 ### ✅ Testing and Quality Assurance
-Practicing and learning how to write unit tests using Vitest and Jest.
+Practicing Test-Driven Development using Jest/Vitest and making sure software meets the required solution.
 
 ## 🌱 Currently Learning
 - Writing cleaner and more maintainable code
