@@ -4,7 +4,7 @@
 
 Information Technology student with passion for building practical web applications. I enjoy writing code, software engineering, and turning ideas into projects by learning through building.
 
-**Focus: JavaScript • React • Node.js • Express • MongoDB**
+**Focus: JavaScript • React • Node.js & Express • Unit Testing & QA**
 
 ## 💻 Tech Stack
 
