@@ -43,6 +43,12 @@ A Social recipe management application helping house cooks answer "Ano kaya lulu
 - [https://ulalam.netlify.app/](https://ulalam.netlify.app/)
 - [Repository](https://github.com/audemarsodato/ulalam)
 
+### Mini-Apps
+
+- [Daily Budget Rate Calculator](https://daily-budget-rate.netlify.app/) - [Repo](https://github.com/audemarsodato/daily-budget-rate)
+- [Barcode Scanner App](https://github.com/audemarsodato/barcode-scanner-app/releases/download/v1.0.0/application-379cb60a-abc9-47cf-83ef-abfe051220b1.apk) - [Repo](https://github.com/audemarsodato/barcode-scanner-app)
+- [Project A(staging; Metro Manila Commuter App(Canceled))](https://project-a-staging.netlify.app/) - [Repo](https://github.com/audemarsodato/project-A)
+
 ## 🔭 What I'm Working On
 
 ### ✅ Testing and Quality Assurance
