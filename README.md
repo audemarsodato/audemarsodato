@@ -6,6 +6,27 @@ Information Technology student with passion for building practical web applicati
 
 **Focus: JavaScript • React • Node.js & Express • Unit Testing & QA**
 
+## 🚀 Featured Projects
+### 📋 EisenPlan
+
+A task management application built with the MERN stack that helps users prioritize tasks using the Eisenhower Matrix.
+
+- [https://eisenplan.netlify.app/](https://eisenplan.netlify.app/)
+- [Repository](https://github.com/audemarsodato/eisenplan)
+
+### 🍳 Ulalam
+
+A Social recipe management application helping house cooks answer "Ano kaya lulutuin kong ulam?" by being able to search ulams using available ingredients.
+
+- [https://ulalam.netlify.app/](https://ulalam.netlify.app/)
+- [Repository](https://github.com/audemarsodato/ulalam)
+
+### Mini-Apps
+
+- [Daily Budget Rate Calculator](https://daily-budget-rate.netlify.app/) - [Repo](https://github.com/audemarsodato/daily-budget-rate)
+- [Barcode Scanner App](https://github.com/audemarsodato/barcode-scanner-app/releases/download/v1.0.0/application-379cb60a-abc9-47cf-83ef-abfe051220b1.apk) - [Repo](https://github.com/audemarsodato/barcode-scanner-app)
+- [Project A(staging; Metro Manila Commuter App(Canceled))](https://project-a-staging.netlify.app/) - [Repo](https://github.com/audemarsodato/project-A)
+
 ## 💻 Tech Stack
 
 <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,html,css,git,github" />
@@ -27,27 +48,6 @@ Information Technology student with passion for building practical web applicati
 ### Tools
 - Git
 - Github
-
-## 🚀 Featured Projects
-### 📋 EisenPlan
-
-A task management application built with the MERN stack that helps users prioritize tasks using the Eisenhower Matrix.
-
-- [https://eisenplan.netlify.app/](https://eisenplan.netlify.app/)
-- [Repository](https://github.com/audemarsodato/eisenplan)
-
-### 🍳 Ulalam
-
-A Social recipe management application helping house cooks answer "Ano kaya lulutuin kong ulam?" by being able to search ulams using available ingredients.
-
-- [https://ulalam.netlify.app/](https://ulalam.netlify.app/)
-- [Repository](https://github.com/audemarsodato/ulalam)
-
-### Mini-Apps
-
-- [Daily Budget Rate Calculator](https://daily-budget-rate.netlify.app/) - [Repo](https://github.com/audemarsodato/daily-budget-rate)
-- [Barcode Scanner App](https://github.com/audemarsodato/barcode-scanner-app/releases/download/v1.0.0/application-379cb60a-abc9-47cf-83ef-abfe051220b1.apk) - [Repo](https://github.com/audemarsodato/barcode-scanner-app)
-- [Project A(staging; Metro Manila Commuter App(Canceled))](https://project-a-staging.netlify.app/) - [Repo](https://github.com/audemarsodato/project-A)
 
 ## 🔭 What I'm Working On
 
